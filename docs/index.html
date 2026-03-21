@@ -1,0 +1,589 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Claude Code Bootcamp — Master AI-Assisted Development</title>
+  <meta name="description" content="A 14-day hands-on bootcamp to master AI-assisted development with Claude Code. Build a real e-commerce app (MiniKart) from scratch."/>
+  <meta name="keywords" content="Claude Code, AI development, bootcamp, e-commerce, MiniKart, programming, AI-assisted coding"/>
+  <meta name="author" content="Arjun Basu"/>
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website"/>
+  <meta property="og:title" content="Claude Code Bootcamp — Master AI-Assisted Development"/>
+  <meta property="og:description" content="Build a real-world e-commerce app in 14 days using AI-assisted development with Claude Code."/>
+  <meta property="og:url" content="https://arjun-basu001.github.io/claude-code-bootcamp/"/>
+  <meta property="og:image" content="https://img.shields.io/badge/Claude_Code_Bootcamp-V1-00B894?style=for-the-badge&labelColor=2d3436&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJ3aGl0ZSI+PHBhdGggZD0iTTEyIDJMNCAyMGgyMEwxMiAyeiIvPjwvc3ZnPg=="/>
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image"/>
+  <meta name="twitter:title" content="Claude Code Bootcamp — Master AI-Assisted Development"/>
+  <meta name="twitter:description" content="Build a real-world e-commerce app in 14 days using AI-assisted development with Claude Code."/>
+
+  <!-- Favicon -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🛒</text></svg>"/>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet"/>
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="css/style.css"/>
+</head>
+<body>
+
+<!-- ============================================
+     Navigation
+     ============================================ -->
+<nav class="navbar" role="navigation" aria-label="Main navigation">
+  <div class="nav-container">
+    <a href="#" class="nav-brand">
+      <span class="brand-icon">🛒</span>
+      <span>Claude Code Bootcamp</span>
+      <span class="brand-tag">V1</span>
+    </a>
+
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#features">Features</a></li>
+      <li><a href="#curriculum">Curriculum</a></li>
+      <li><a href="#tech-stack">Tech Stack</a></li>
+      <li><a href="#getting-started">Get Started</a></li>
+      <li><a href="#faq">FAQ</a></li>
+      <li>
+        <a href="https://github.com/arjun-basu001/claude-code-bootcamp" target="_blank" class="nav-cta">
+          <i class="fab fa-github"></i> GitHub
+        </a>
+      </li>
+    </ul>
+
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- ============================================
+     Hero Section
+     ============================================ -->
+<section class="hero" id="hero">
+  <div class="container">
+    <div class="hero-content">
+      <div class="hero-badge">
+        <i class="fas fa-seedling"></i>
+        Foundation Track — Beginner Friendly
+      </div>
+
+      <h1>
+        Master <span class="gradient-text">AI-Assisted</span><br/>Development
+      </h1>
+
+      <p class="hero-subtitle">
+        Build a real-world e-commerce application from scratch using Claude Code.
+        A hands-on 14-day bootcamp that transforms how you write code.
+      </p>
+
+      <div class="hero-buttons">
+        <a href="#getting-started" class="btn btn-primary">
+          <i class="fas fa-rocket"></i> Start Learning
+        </a>
+        <a href="https://github.com/arjun-basu001/claude-code-bootcamp" target="_blank" class="btn btn-outline">
+          <i class="fab fa-github"></i> View on GitHub
+        </a>
+      </div>
+
+      <div class="hero-stats">
+        <div class="stat-item">
+          <span class="stat-number" data-count="14" data-suffix=" Days">0</span>
+          <span class="stat-label">Duration</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number" data-count="1" data-suffix=" Project">0</span>
+          <span class="stat-label">Real App Built</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number" data-count="7" data-suffix="+">0</span>
+          <span class="stat-label">Skills Mastered</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number" data-count="4" data-suffix=" Guides">0</span>
+          <span class="stat-label">Claude Skill Packs</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================
+     What You'll Build
+     ============================================ -->
+<section class="section" id="features">
+  <div class="container">
+    <div class="section-header fade-in">
+      <div class="section-label"><i class="fas fa-shopping-cart"></i> What You'll Build</div>
+      <h2 class="section-title">MiniKart — A Full-Stack E-Commerce App</h2>
+      <p class="section-subtitle">
+        Build every feature a modern online store needs, from authentication to checkout.
+      </p>
+    </div>
+
+    <div class="features-grid">
+      <div class="card fade-in">
+        <div class="card-icon"><i class="fas fa-lock"></i></div>
+        <h3>Authentication & Security</h3>
+        <p>JWT-based auth, password hashing, role-based access control, and security best practices — all built with Claude's guidance.</p>
+      </div>
+
+      <div class="card fade-in">
+        <div class="card-icon"><i class="fas fa-boxes-stacked"></i></div>
+        <h3>Product Catalog</h3>
+        <p>Full CRUD operations, category management, search &amp; filtering, image handling, and admin product management.</p>
+      </div>
+
+      <div class="card fade-in">
+        <div class="card-icon"><i class="fas fa-cart-shopping"></i></div>
+        <h3>Shopping Cart</h3>
+        <p>Persistent cart, add/remove items, quantity management, price calculations — seamless shopping experience.</p>
+      </div>
+
+      <div class="card fade-in">
+        <div class="card-icon"><i class="fas fa-credit-card"></i></div>
+        <h3>Checkout & Orders</h3>
+        <p>Complete checkout flow with mocked payments, order processing, tracking, and detailed order history.</p>
+      </div>
+
+      <div class="card fade-in">
+        <div class="card-icon"><i class="fas fa-chart-line"></i></div>
+        <h3>Admin Dashboard</h3>
+        <p>Product management, order processing, user oversight, and analytics — a complete back-office solution.</p>
+      </div>
+
+      <div class="card fade-in">
+        <div class="card-icon"><i class="fas fa-vial"></i></div>
+        <h3>Testing & DevOps</h3>
+        <p>Comprehensive test suites with Jest, Docker containerization, CI/CD pipelines, and production-ready deployment.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================
+     Curriculum
+     ============================================ -->
+<section class="section" id="curriculum">
+  <div class="container">
+    <div class="section-header fade-in">
+      <div class="section-label"><i class="fas fa-calendar-alt"></i> Curriculum</div>
+      <h2 class="section-title">14-Day Learning Path</h2>
+      <p class="section-subtitle">
+        A carefully structured progression from setup to deployment.
+      </p>
+    </div>
+
+    <div class="curriculum-grid">
+      <!-- Week 1 -->
+      <div class="week-card fade-in">
+        <span class="week-label">Days 1–2</span>
+        <h3>🏗️ Setup & Database</h3>
+        <ul>
+          <li><i class="fas fa-check-circle"></i> Environment configuration</li>
+          <li><i class="fas fa-check-circle"></i> Project scaffolding with Claude</li>
+          <li><i class="fas fa-check-circle"></i> Database schema design</li>
+          <li><i class="fas fa-check-circle"></i> Migrations & seed data</li>
+        </ul>
+      </div>
+
+      <div class="week-card fade-in">
+        <span class="week-label">Days 3–4</span>
+        <h3>🔐 Authentication</h3>
+        <ul>
+          <li><i class="fas fa-check-circle"></i> User registration & login</li>
+          <li><i class="fas fa-check-circle"></i> JWT token management</li>
+          <li><i class="fas fa-check-circle"></i> Password hashing & security</li>
+          <li><i class="fas fa-check-circle"></i> Protected routes & middleware</li>
+        </ul>
+      </div>
+
+      <div class="week-card fade-in">
+        <span class="week-label">Days 5–7</span>
+        <h3>📦 Products & Cart</h3>
+        <ul>
+          <li><i class="fas fa-check-circle"></i> Product CRUD APIs</li>
+          <li><i class="fas fa-check-circle"></i> Search & filtering</li>
+          <li><i class="fas fa-check-circle"></i> Shopping cart logic</li>
+          <li><i class="fas fa-check-circle"></i> React frontend components</li>
+        </ul>
+      </div>
+
+      <div class="week-card fade-in">
+        <span class="week-label">Days 8–9</span>
+        <h3>💳 Checkout & Orders</h3>
+        <ul>
+          <li><i class="fas fa-check-circle"></i> Checkout flow</li>
+          <li><i class="fas fa-check-circle"></i> Mocked payment integration</li>
+          <li><i class="fas fa-check-circle"></i> Order processing</li>
+          <li><i class="fas fa-check-circle"></i> Order tracking & history</li>
+        </ul>
+      </div>
+
+      <div class="week-card fade-in">
+        <span class="week-label">Days 10–11</span>
+        <h3>👨‍💼 Admin Dashboard</h3>
+        <ul>
+          <li><i class="fas fa-check-circle"></i> Admin panel UI</li>
+          <li><i class="fas fa-check-circle"></i> Product management</li>
+          <li><i class="fas fa-check-circle"></i> Order management</li>
+          <li><i class="fas fa-check-circle"></i> User management</li>
+        </ul>
+      </div>
+
+      <div class="week-card fade-in">
+        <span class="week-label">Days 12–14</span>
+        <h3>🚀 Testing & Deploy</h3>
+        <ul>
+          <li><i class="fas fa-check-circle"></i> Unit & integration tests</li>
+          <li><i class="fas fa-check-circle"></i> Docker containerization</li>
+          <li><i class="fas fa-check-circle"></i> CI/CD pipelines</li>
+          <li><i class="fas fa-check-circle"></i> Review & polish</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================
+     Tech Stack
+     ============================================ -->
+<section class="section" id="tech-stack">
+  <div class="container">
+    <div class="section-header fade-in">
+      <div class="section-label"><i class="fas fa-layer-group"></i> Technology Stack</div>
+      <h2 class="section-title">Modern Tools, Industry Standards</h2>
+      <p class="section-subtitle">
+        Learn with the same technologies used by top tech companies.
+      </p>
+    </div>
+
+    <div class="tech-grid fade-in">
+      <div class="tech-item">
+        <i class="fab fa-react"></i>
+        <span class="tech-name">React 18</span>
+        <span class="tech-role">Frontend</span>
+      </div>
+      <div class="tech-item">
+        <i class="fab fa-node-js"></i>
+        <span class="tech-name">Node.js</span>
+        <span class="tech-role">Runtime</span>
+      </div>
+      <div class="tech-item">
+        <i class="fas fa-server"></i>
+        <span class="tech-name">Express.js</span>
+        <span class="tech-role">Backend</span>
+      </div>
+      <div class="tech-item">
+        <i class="fas fa-database"></i>
+        <span class="tech-name">PostgreSQL</span>
+        <span class="tech-role">Database</span>
+      </div>
+      <div class="tech-item">
+        <i class="fas fa-code"></i>
+        <span class="tech-name">TypeScript</span>
+        <span class="tech-role">Language</span>
+      </div>
+      <div class="tech-item">
+        <i class="fas fa-wind"></i>
+        <span class="tech-name">Tailwind CSS</span>
+        <span class="tech-role">Styling</span>
+      </div>
+      <div class="tech-item">
+        <i class="fab fa-docker"></i>
+        <span class="tech-name">Docker</span>
+        <span class="tech-role">Containers</span>
+      </div>
+      <div class="tech-item">
+        <i class="fab fa-github"></i>
+        <span class="tech-name">GitHub Actions</span>
+        <span class="tech-role">CI/CD</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================
+     Prerequisites / Who This Is For
+     ============================================ -->
+<section class="section" id="prerequisites">
+  <div class="container">
+    <div class="section-header fade-in">
+      <div class="section-label"><i class="fas fa-user-check"></i> Who This Is For</div>
+      <h2 class="section-title">Prerequisites & Ideal Learner</h2>
+      <p class="section-subtitle">
+        You don't need to be an expert — just bring curiosity and willingness to learn.
+      </p>
+    </div>
+
+    <div class="prereq-grid">
+      <div class="prereq-card fade-in">
+        <h3><i class="fas fa-check-circle" style="color:var(--primary)"></i> Required Knowledge</h3>
+        <ul class="prereq-list">
+          <li><i class="fas fa-circle-dot"></i> Basic HTML, CSS & JavaScript</li>
+          <li><i class="fas fa-circle-dot"></i> Familiarity with any programming language</li>
+          <li><i class="fas fa-circle-dot"></i> Basic command line / terminal usage</li>
+          <li><i class="fas fa-circle-dot"></i> Git fundamentals (clone, commit, push)</li>
+        </ul>
+      </div>
+
+      <div class="prereq-card fade-in">
+        <h3><i class="fas fa-toolbox" style="color:var(--accent)"></i> Required Tools</h3>
+        <ul class="prereq-list">
+          <li><i class="fas fa-circle-dot"></i> Claude Code access (claude.ai or API)</li>
+          <li><i class="fas fa-circle-dot"></i> Node.js 18+ installed</li>
+          <li><i class="fas fa-circle-dot"></i> VS Code, Cursor, or preferred IDE</li>
+          <li><i class="fas fa-circle-dot"></i> PostgreSQL 14+ (or Docker)</li>
+          <li><i class="fas fa-circle-dot"></i> Git installed</li>
+        </ul>
+      </div>
+
+      <div class="prereq-card fade-in">
+        <h3><i class="fas fa-bullseye" style="color:var(--secondary-light)"></i> Perfect For You If</h3>
+        <ul class="prereq-list">
+          <li><i class="fas fa-circle-dot"></i> You want to learn AI-assisted coding</li>
+          <li><i class="fas fa-circle-dot"></i> You're a student or early-career developer</li>
+          <li><i class="fas fa-circle-dot"></i> You want to build a portfolio project</li>
+          <li><i class="fas fa-circle-dot"></i> You want to accelerate your workflow</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================
+     Getting Started
+     ============================================ -->
+<section class="section" id="getting-started">
+  <div class="container">
+    <div class="section-header fade-in">
+      <div class="section-label"><i class="fas fa-play-circle"></i> Getting Started</div>
+      <h2 class="section-title">Start Building in Minutes</h2>
+      <p class="section-subtitle">
+        Four simple steps to begin your AI-assisted development journey.
+      </p>
+    </div>
+
+    <div class="path-container fade-in">
+      <div class="path-line"></div>
+
+      <div class="path-step">
+        <div class="path-marker">1</div>
+        <div class="path-content">
+          <h3>Clone the Repository</h3>
+          <p>Get all bootcamp materials — the 14-day checklist, project spec, and Claude skill guides — with a single command:<br>
+          <code style="background:rgba(0,184,148,.12);padding:4px 10px;border-radius:6px;font-family:var(--font-mono);font-size:.85rem;color:var(--primary-light);display:inline-block;margin-top:8px">git clone https://github.com/arjun-basu001/claude-code-bootcamp.git</code></p>
+        </div>
+      </div>
+
+      <div class="path-step">
+        <div class="path-marker">2</div>
+        <div class="path-content">
+          <h3>Review the Materials</h3>
+          <p>Read <strong>PROJECT_SPEC.md</strong> to understand what you're building, then browse the <strong>claude-skills/</strong> directory for prompting templates, debugging strategies, and testing guides.</p>
+        </div>
+      </div>
+
+      <div class="path-step">
+        <div class="path-marker">3</div>
+        <div class="path-content">
+          <h3>Follow the 14-Day Checklist</h3>
+          <p>Open <strong>BOOTCAMP_CHECKLIST.md</strong> and start Day 1. Each day has clear objectives, tasks, and Claude Code skills to practice. Track your progress with the built-in checkboxes.</p>
+        </div>
+      </div>
+
+      <div class="path-step">
+        <div class="path-marker">4</div>
+        <div class="path-content">
+          <h3>Build MiniKart!</h3>
+          <p>Use Claude Code to scaffold, develop, test, and deploy your e-commerce app. Don't just copy-paste — understand, experiment, and iterate with AI assistance.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================
+     FAQ
+     ============================================ -->
+<section class="section" id="faq">
+  <div class="container">
+    <div class="section-header fade-in">
+      <div class="section-label"><i class="fas fa-circle-question"></i> FAQ</div>
+      <h2 class="section-title">Frequently Asked Questions</h2>
+    </div>
+
+    <div class="faq-container fade-in">
+      <div class="faq-item">
+        <button class="faq-question">
+          How much time do I need per day?
+          <i class="fas fa-chevron-down"></i>
+        </button>
+        <div class="faq-answer">
+          <p>Plan for <strong>3-5 hours per day</strong>. The bootcamp is flexible — you can adjust the pace to fit your schedule. Some days are lighter (setup), while feature-heavy days may take longer.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question">
+          Do I need prior experience with AI coding tools?
+          <i class="fas fa-chevron-down"></i>
+        </button>
+        <div class="faq-answer">
+          <p>Not at all! This bootcamp is specifically designed for developers who are <strong>new to AI-assisted development</strong>. We teach effective prompting strategies from Day 1, with dedicated skill guides for every aspect.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question">
+          Can I use a different tech stack?
+          <i class="fas fa-chevron-down"></i>
+        </button>
+        <div class="faq-answer">
+          <p>Absolutely! While we recommend Node.js + React + PostgreSQL, the AI-assisted development principles apply to any stack. Feel free to use Python, Go, Vue, Svelte, or whatever you're comfortable with.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question">
+          What if I get stuck?
+          <i class="fas fa-chevron-down"></i>
+        </button>
+        <div class="faq-answer">
+          <p>Use the debugging templates in <code>claude-skills/debugging-templates.md</code>, ask Claude directly for help, or open an issue in the GitHub repository. The skill guides cover common pitfalls and solutions.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question">
+          What's the difference between V1 and V2?
+          <i class="fas fa-chevron-down"></i>
+        </button>
+        <div class="faq-answer">
+          <p><strong>V1 (this bootcamp)</strong> teaches you to use Claude Code effectively as a solo developer building a complete app. <strong>V2</strong> is the advanced track — you'll orchestrate 35+ specialized AI personas to build enterprise-scale systems for 20M+ users. Complete V1 first!</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question">
+          Is this bootcamp free?
+          <i class="fas fa-chevron-down"></i>
+        </button>
+        <div class="faq-answer">
+          <p>Yes! The entire curriculum, skill guides, and project specifications are <strong>completely open source</strong>. You'll need your own Claude Code access, but all bootcamp materials are free to use, modify, and share.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================
+     Next Level — V2 CTA
+     ============================================ -->
+<section class="section" id="next-level">
+  <div class="container">
+    <div class="next-level fade-in">
+      <h2>🔥 Ready for the Advanced Track?</h2>
+      <p>
+        Once you've mastered the fundamentals, take your skills to the next level with the
+        Claude Code Bootcamp V2 — a 28-day intensive on orchestrating AI teams.
+      </p>
+
+      <div class="comparison-grid">
+        <div class="comparison-card current">
+          <span class="comp-badge">✅ You Are Here</span>
+          <h3>V1 — Foundation</h3>
+          <ul>
+            <li><i class="fas fa-circle"></i> 14-day bootcamp</li>
+            <li><i class="fas fa-circle"></i> Build MiniKart from scratch</li>
+            <li><i class="fas fa-circle"></i> Learn AI-assisted development</li>
+            <li><i class="fas fa-circle"></i> Single developer + Claude</li>
+            <li><i class="fas fa-circle"></i> Full-stack fundamentals</li>
+          </ul>
+        </div>
+
+        <div class="comparison-card next">
+          <span class="comp-badge">🚀 Next Level</span>
+          <h3>V2 — Advanced</h3>
+          <ul>
+            <li><i class="fas fa-circle"></i> 28-day intensive</li>
+            <li><i class="fas fa-circle"></i> Scale to 20M+ users</li>
+            <li><i class="fas fa-circle"></i> Orchestrate 35+ AI personas</li>
+            <li><i class="fas fa-circle"></i> Enterprise architecture</li>
+            <li><i class="fas fa-circle"></i> Production DevOps & SRE</li>
+          </ul>
+        </div>
+      </div>
+
+      <a href="https://github.com/arjun-basu001/claude-code-bootcamp-v2" target="_blank" class="btn btn-primary" style="background:var(--secondary);">
+        <i class="fas fa-arrow-right"></i> Explore V2 Bootcamp
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================
+     Footer
+     ============================================ -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <h3>🛒 Claude Code Bootcamp</h3>
+        <p>Your first step into AI-assisted development. An open-source 14-day program to master building real apps with Claude Code.</p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Resources</h4>
+        <ul>
+          <li><a href="https://github.com/arjun-basu001/claude-code-bootcamp/blob/populate-bootcamp-materials/BOOTCAMP_CHECKLIST.md" target="_blank">14-Day Checklist</a></li>
+          <li><a href="https://github.com/arjun-basu001/claude-code-bootcamp/blob/populate-bootcamp-materials/PROJECT_SPEC.md" target="_blank">Project Spec</a></li>
+          <li><a href="https://github.com/arjun-basu001/claude-code-bootcamp/tree/populate-bootcamp-materials/claude-skills" target="_blank">Claude Skills</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Bootcamps</h4>
+        <ul>
+          <li><a href="#">V1 — Foundation</a></li>
+          <li><a href="https://github.com/arjun-basu001/claude-code-bootcamp-v2" target="_blank">V2 — Advanced</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Community</h4>
+        <ul>
+          <li><a href="https://docs.anthropic.com/" target="_blank">Claude Docs</a></li>
+          <li><a href="https://github.com/arjun-basu001/claude-code-bootcamp/issues" target="_blank">Report Issue</a></li>
+          <li><a href="https://github.com/arjun-basu001/claude-code-bootcamp" target="_blank">Contribute</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>© 2026 Claude Code Bootcamp. Open source &amp; free for everyone.</span>
+      <div class="social-links">
+        <a href="https://twitter.com/intent/tweet?text=🚀%20Learning%20AI-assisted%20development%20with%20the%20Claude%20Code%20Bootcamp!&url=https://github.com/arjun-basu001/claude-code-bootcamp&hashtags=ClaudeCode,AI,WebDev" target="_blank" title="Share on Twitter"><i class="fab fa-twitter"></i></a>
+        <a href="https://www.linkedin.com/shareArticle?mini=true&url=https://github.com/arjun-basu001/claude-code-bootcamp&title=Claude%20Code%20Bootcamp" target="_blank" title="Share on LinkedIn"><i class="fab fa-linkedin"></i></a>
+        <a href="https://github.com/arjun-basu001/claude-code-bootcamp" target="_blank" title="GitHub"><i class="fab fa-github"></i></a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- Scripts -->
+<script src="js/main.js"></script>
+
+</body>
+</html>
